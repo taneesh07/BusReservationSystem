@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.Region?>
+
+<BorderPane style="-fx-background-color: #F5F5F5;" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.srm.busconnect.controller.PassengerController">
+    <top>
+        <fx:include source="Navbar.fxml"/>
+    </top>
+    <center>
+        <HBox alignment="CENTER" spacing="20.0">
+            <padding>
+                <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+            </padding>
+            <children>
+                <!-- Left: Passenger Form -->
+                <VBox styleClass="card" HBox.hgrow="ALWAYS" spacing="15.0" maxWidth="600">
+                    <Label styleClass="header-label" text="Passenger Details" />
+                    <Separator />
+                    
+                    <Label text="Full Name" />
+                    <TextField fx:id="nameField" promptText="Name as on ID" />
+                    
+                    <HBox spacing="10">
+                        <VBox HBox.hgrow="ALWAYS">
+                            <Label text="Age" />
+                            <TextField fx:id="ageField" promptText="Age" />
+                        </VBox>
+                        <VBox HBox.hgrow="ALWAYS">
+                            <Label text="Gender" />
+                            <ComboBox fx:id="genderCombo" promptText="Select" maxWidth="Infinity"/>
+                        </VBox>
+                    </HBox>
+                    
+                    <Label text="Email Address" />
+                    <TextField fx:id="emailField" promptText="Ticket will be sent here" />
+                    
+                    <Label text="Mobile Number" />
+                    <TextField fx:id="mobileField" promptText="SMS will be sent here" />
+                    
+                    <Label text="Note: ID Proof required during journey" style="-fx-text-fill: grey; -fx-font-size: 12px;" />
+                    <Label text="ID Card Number" />
+                    <TextField fx:id="idNumberField" promptText="Aadhar / PAN / DL" />
+                    
+                </VBox>
+                
+                <!-- Right: Summary -->
+                <VBox styleClass="card" alignment="TOP_CENTER" spacing="15.0" minWidth="300">
+                    <Label styleClass="header-label" text="Booking Summary" />
+                    <Separator />
+                    
+                    <VBox spacing="5" alignment="CENTER_LEFT">
+                        <Label fx:id="busNameLabel" style="-fx-font-weight: bold; -fx-font-size: 16px;" />
+                        <Label fx:id="routeLabel" style="-fx-text-fill: grey;" />
+                    </VBox>
+                    
+                    <Separator />
+                    
+                    <HBox spacing="10">
+                        <Label text="Seats:" />
+                        <Label fx:id="seatsLabel" wrapText="true" style="-fx-font-weight: bold;"/>
+                    </HBox>
+                    
+                    <HBox spacing="10">
+                        <Label text="Total to Pay:" />
+                        <Label fx:id="totalLabel" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #C62828;" text="₹0.0" />
+                    </HBox>
+                    
+                    <Region VBox.vgrow="ALWAYS" />
+                    
+                    <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleConfirmBooking" styleClass="button" text="CONFIRM &amp; BOOK" />
+                </VBox>
+            </children>
+        </HBox>
+    </center>
+</BorderPane>

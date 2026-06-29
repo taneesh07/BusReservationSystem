@@ -1,0 +1,89 @@
+/* Global Colors */
+.root {
+    -fx-primary-color: #C62828; /* Dark Red */
+    -fx-accent-color: #FF9800; /* Orange */
+    -fx-bg-color: #F5F5F5;
+    -fx-font-family: 'Segoe UI', sans-serif;
+}
+
+/* Base Components */
+.button {
+    -fx-background-color: -fx-accent-color;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+    -fx-padding: 10 20;
+}
+
+.button:hover {
+    -fx-background-color: #F57C00; /* Darker Orange */
+}
+
+.title-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-primary-color;
+}
+
+.header-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+/* Card Styling */
+.card {
+    -fx-background-color: white;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
+    -fx-background-radius: 10px;
+    -fx-padding: 30;
+}
+
+/* Login/Signup Specific */
+.login-bg {
+    -fx-background-color: linear-gradient(to bottom right, #C62828, #B71C1C);
+}
+
+.text-field {
+    -fx-background-radius: 5px;
+    -fx-border-color: #DDDDDD;
+    -fx-border-radius: 5px;
+    -fx-padding: 8;
+}
+
+.text-field:focused {
+    -fx-border-color: -fx-accent-color;
+}
+
+/* Navigation Bar */
+.navbar {
+    -fx-background-color: -fx-primary-color;
+    -fx-padding: 10 20;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+.nav-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+}
+
+.seat-available {
+    -fx-background-color: #4CAF50;
+    -fx-pref-width: 40;
+    -fx-pref-height: 40;
+}
+.seat-booked {
+    -fx-background-color: #9E9E9E;
+    -fx-pref-width: 40;
+    -fx-pref-height: 40;
+}
+.seat-selected {
+    -fx-background-color: #FF9800;
+    -fx-pref-width: 40;
+    -fx-pref-height: 40;
+}

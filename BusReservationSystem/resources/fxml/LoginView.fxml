@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<StackPane styleClass="login-bg" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.srm.busconnect.controller.LoginController">
+    <children>
+        <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" styleClass="card" spacing="20.0">
+            <padding>
+                <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+            </padding>
+            <children>
+                <Label styleClass="title-label" text="SRM BusConnect" />
+                <Label styleClass="header-label" text="Sign In" />
+                
+                <VBox spacing="10.0" alignment="CENTER_LEFT">
+                    <Label text="Email or Mobile" />
+                    <TextField fx:id="emailField" promptText="Enter your email or mobile" />
+                </VBox>
+                
+                <VBox spacing="10.0" alignment="CENTER_LEFT">
+                    <Label text="Password" />
+                    <PasswordField fx:id="passwordField" promptText="Enter your password" />
+                </VBox>
+                
+                <HBox alignment="CENTER_RIGHT">
+                    <Hyperlink onAction="#handleForgotPassword" text="Forgot Password?" textFill="#c62828" />
+                </HBox>
+                
+                <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleLogin" styleClass="button" text="LOGIN" />
+                
+                <HBox alignment="CENTER" spacing="5.0">
+                    <Label text="Don't have an account?" />
+                    <Hyperlink onAction="#handleSignUpLink" text="Sign Up" textFill="#c62828" font="$x1" />
+                </HBox>
+                
+                <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleGoogleLogin" style="-fx-background-color: white; -fx-text-fill: black; -fx-border-color: #ddd;" text="Continue with Google" />
+            </children>
+        </VBox>
+    </children>
+</StackPane>

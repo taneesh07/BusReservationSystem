@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane style="-fx-background-color: #F5F5F5;" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.srm.busconnect.controller.BusResultController">
+    <top>
+        <fx:include source="Navbar.fxml"/>
+    </top>
+    <center>
+        <VBox spacing="20.0">
+            <padding>
+                <Insets bottom="20.0" left="40.0" right="40.0" top="20.0" />
+            </padding>
+            <children>
+                <VBox>
+                    <Label fx:id="routeLabel" styleClass="title-label" text="Route" />
+                    <Label fx:id="dateLabel" style="-fx-text-fill: grey;" text="Date" />
+                </VBox>
+                
+                <ScrollPane fitToWidth="true" style="-fx-background-color: transparent; -fx-background: #F5F5F5;">
+                    <content>
+                        <VBox fx:id="busListContainer" spacing="15.0">
+                            <!-- Dynamic Cards Added Here -->
+                        </VBox>
+                    </content>
+                </ScrollPane>
+            </children>
+        </VBox>
+    </center>
+</BorderPane>

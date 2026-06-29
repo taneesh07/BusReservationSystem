@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane style="-fx-background-color: #F5F5F5;" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.srm.busconnect.controller.DashboardController">
+    <top>
+        <fx:include source="Navbar.fxml"/>
+    </top>
+    <center>
+        <VBox alignment="CENTER" spacing="30.0">
+            <children>
+                <Label styleClass="title-label" text="Where do you want to go?" />
+                
+                <VBox alignment="CENTER" maxWidth="600" styleClass="card" spacing="20.0">
+                    <padding>
+                        <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+                    </padding>
+                    <children>
+                        <Label styleClass="header-label" text="Search Buses" />
+                        
+                        <GridPane hgap="20.0" vgap="20.0" alignment="CENTER">
+                            <VBox spacing="5" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                                <Label text="From City" />
+                                <ComboBox fx:id="fromCityCombo" prefWidth="250.0" promptText="Select Source" />
+                            </VBox>
+                            
+                            <VBox spacing="5" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                                <Label text="To City" />
+                                <ComboBox fx:id="toCityCombo" prefWidth="250.0" promptText="Select Destination" />
+                            </VBox>
+                            
+                            <VBox spacing="5" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                                <Label text="Journey Date" />
+                                <DatePicker fx:id="journeyDate" prefWidth="250.0" />
+                            </VBox>
+                        </GridPane>
+                        
+                        <Button maxWidth="200" mnemonicParsing="false" onAction="#handleSearch" styleClass="button" text="SEARCH BUSES" />
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+    </center>
+</BorderPane>
